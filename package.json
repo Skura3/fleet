@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-fleet",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-platform agent orchestration plugin and shared memory nest for Antigravity.",
+  "bin": {
+    "fleet": "./bin/fleet.mjs"
+  },
+  "scripts": {
+    "test": "node --no-warnings --test \"tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT",
+  "author": "Skura3",
+  "homepage": "https://github.com/Skura3/fleet#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Skura3/fleet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Skura3/fleet/issues"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fleet",
+  "displayName": "Fleet",
+  "version": "1.1.0",
+  "description": "多平台 Agent 协同编排插件：大脑-小脑-手脚分层调度，融合豆包 19 模型、四协议 API、ACP 外部 Agent、动态健康降级、Worktree 三路审查、并发早停盲评与共享记忆巢。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查看当前 Fleet 舰队状态、可用模型路由表与记忆巢同步状态",
+    "用大脑-小脑-手脚模式拆解并并行完成一个前后端开发任务",
+    "生成一份图文混排的 Word / PDF 技术报告或联动 ppt-master 制作演示文稿"
+  ],
+  "author": "Skura3",
+  "repository": "https://github.com/Skura3/fleet"
+}
